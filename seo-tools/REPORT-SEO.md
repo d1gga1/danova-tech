@@ -1,5 +1,23 @@
 # Danova Tech — ottimizzazione SEO
 
+## Aggiornamento 12 dicembre 2026: controllo completo
+
+### Audit (2.273 file HTML: 371 pagine indicizzabili, 1.833 redirect verso danovastand/danovacostruzioni, 69 noindex)
+Pulito: 0 link interni rotti, 0 errori hreflang, canonical corretti, un H1, JSON-LD valido, sitemap = pagine indicizzabili.
+Sito online raggiungibile, robots.txt e llms.txt serviti.
+
+### Corretto
+- 7 title oltre 65 caratteri (troncati da Google) portati a 46-56: gestionale-hotel, gestionale-palestra, gestionale-negozio,
+  de/webagentur-suedtirol, fr/contact, app-fidelizzazione-clienti, agenzia-seo-milano.
+- /lavori/: meta description da 183 a 141 caratteri.
+- sitemap.xml: lastmod 2026-12-12 sulle 8 pagine.
+
+### Da fare
+- IndexNow non inviato dopo il 20/11 (il 26/11 la sitemap e' cambiata): dopo la pubblicazione `bash seo-tools/indexnow.sh`.
+- Restano i punti aperti del 20/11 (Bing Places, autore con nome e foto, recensioni, menzioni esterne).
+
+---
+
 ## Aggiornamento 26 novembre 2026: doorway e popup mobile
 
 ### Audit indipendente (439 pagine reali, 1.834 redirect, 68 noindex, sitemap 371 URL)
